@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pankaj Bhardwaj Official</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#071223;
+color:#fff;
+text-align:center;
+}
+
+.ticker{
+background:#111;
+padding:10px;
+color:#00ff99;
+font-weight:bold;
+}
+
+.hero{
+padding:40px 20px;
+}
+
+.hero img{
+width:180px;
+height:180px;
+border-radius:50%;
+border:5px solid #1e90ff;
+}
+
+.hero h1{
+margin-top:20px;
+font-size:38px;
+color:#00bfff;
+}
+
+.hero h3{
+margin:10px;
+color:#ccc;
+}
+
+.hero p{
+margin:20px;
+font-size:18px;
+line-height:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#0099ff;
+color:#fff;
+text-decoration:none;
+border-radius:50px;
+font-size:20px;
+font-weight:bold;
+margin-top:20px;
+}
+
+.btn:hover{
+background:#0066ff;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+padding:30px;
+}
+
+.box{
+background:#111827;
+padding:20px;
+border-radius:15px;
+}
+
+footer{
+padding:25px;
+color:#888;
+}
+</style>
+
+<script src="https://s3.tradingview.com/tv.js"></script>
+
+</head>
+
+<body>
+
+<div class="ticker">
+<marquee>
+🔴 LIVE NIFTY | BANKNIFTY | BTC | CRYPTO MARKET
+</marquee>
+</div>
+
+<section class="hero">
+
+<img src="logo.png">
+
+<h1>PANKAJ BHARDWAJ</h1>
+
+<h3>OFFICIAL TRADING CHANNEL</h3>
+
+<p>
+📈 Daily Market Analysis<br>
+⚡ Live Trading Signals<br>
+🛡 Risk Management
+</p>
+
+<a class="btn" href="https://t.me/+xnSisG9h-owwN2Vl">
+🚀 JOIN TELEGRAM
+</a>
+
+</section>
+
+<div id="tradingview_chart" style="height:500px;"></div>
+
+<script>
+new TradingView.widget({
+container_id:"tradingview_chart",
+autosize:true,
+symbol:"NSE:NIFTY",
+interval:"15",
+theme:"dark",
+style:"1",
+locale:"en",
+allow_symbol_change:true
+});
+</script>
+
+<section class="features">
+
+<div class="box">
+<h2>10K+</h2>
+<p>Members</p>
+</div>
+
+<div class="box">
+<h2>Daily</h2>
+<p>Market Updates</p>
+</div>
+
+<div class="box">
+<h2>Live</h2>
+<p>Trading Signals</p>
+</div>
+
+<div class="box">
+<h2>Free</h2>
+<p>Telegram Access</p>
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Pankaj Bhardwaj Official
+
+</footer>
+
+</body>
+</html>
